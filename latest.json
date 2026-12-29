@@ -1,6 +1,7 @@
 {
-  "build": 32,
-  "url": "https://shinwb.github.io/magnet-slide-ota/bundles/32.zip",
-  "checksum": "1847f33b52a6c0aa6ff2beca9eda76353d9a97778aa1f140aadd78a19b62dec1",
-  "date": "2026-12-29T22:03:39.041Z"
+  "build": 33,
+  "url": "https://shinwb.github.io/magnet-slide-ota/bundles/33.zip",
+  "checksum": "f6346789167e327e326b5270f0288b65039cc18ac9baab8f41de627348938f93",
+  "date": "2026-12-29T22:17:03.848Z",
+  "sig": "tnQ3h3E03ma/GDHjBZZWcsE0nZtzmM4qmixqSCmJ9usQ5SNIh5FgLEYZ8jAH72nb3pMh3xkH1v5w/l+ehK2cjg=="
 }
